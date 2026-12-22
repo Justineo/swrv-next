@@ -4,7 +4,7 @@ packages:
 
 catalog:
   "@playwright/test": 1.66.0
-  "@types/node": 24.19.5
+  "@types/node": 26.6.12
   "@vue/server-renderer": 3.5.47
   bumpp: 12.3.0
   dequal: 2.0.3
